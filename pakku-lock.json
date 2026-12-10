@@ -116,7 +116,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "architectury-13.0.11-fabric.jar",
+                    "file_name": "architectury-13.0.12-fabric.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -125,18 +125,18 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/Pzc2FP5K/architectury-13.0.11-fabric.jar",
-                    "id": "Pzc2FP5K",
+                    "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/WklfM1A0/architectury-13.0.12-fabric.jar",
+                    "id": "WklfM1A0",
                     "parent_id": "lhGA9TYQ",
                     "hashes": {
-                        "sha512": "53314eb34890b11ad3c06c6f3ba2d01ae1ca756235ce4f0574e4b0544952a2ab3c628c81b521653d6487d62c5dc3055e06fed6367a3a499bafad909512f0c716",
-                        "sha1": "18200609d4c3571c4237b50884966f6fd82431ea"
+                        "sha512": "e436b24aa54f9401bd0c3bfff95fd8df1fe44ebb7ea6e41aca0b337e09413265fbf96761065b8d7ebf3fabe45bd0fad0dee43d302efbf43e7bb8853dc9c821af",
+                        "sha1": "40207f77dcce4b19e64d2ad8ec53ecdf53147278"
                     },
                     "required_dependencies": [
                         "P7dR8mSH"
                     ],
-                    "size": 600921,
-                    "date_published": "2026-07-23T09:57:30.288849Z"
+                    "size": 600949,
+                    "date_published": "2026-11-14T11:30:41.018726Z"
                 }
             ]
         },
@@ -156,7 +156,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "beautify-3.0.0+1.21.1.jar",
+                    "file_name": "beautify-3.7.5-fabric+1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -164,16 +164,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/DhSSvaxs/versions/tY6FTt9y/beautify-3.0.0+1.21.1.jar",
-                    "id": "tY6FTt9y",
+                    "url": "https://cdn.modrinth.com/data/DhSSvaxs/versions/jvXuxWAz/beautify-3.7.5-fabric+1.21.1.jar",
+                    "id": "jvXuxWAz",
                     "parent_id": "DhSSvaxs",
                     "hashes": {
-                        "sha512": "ca1eaea848841c9ab2c366f16f8900e59b427568394ea4d7750f022544e32fe6bc3ec18528321a42ecb90546a5155cce96d7e7a5cc1bc7c5b6638ffaa3fb10df",
-                        "sha1": "ac9abcbb38bedf42aba6984e0deefd70e712a42f"
+                        "sha512": "6612c9cf89ac628fe4c57366ec7dd6ff3eaddeb320fb8daa3da186667262b46ce428d43e210b4d5c6071ec861e15dbdbb6afe3caffc866ac87b7f5028272f454",
+                        "sha1": "9b29d03bc614042c6b58f3377c4c094a12753d20"
                     },
-                    "required_dependencies": [],
-                    "size": 905029,
-                    "date_published": "2026-10-06T10:20:31.118109Z"
+                    "required_dependencies": [
+                        "P7dR8mSH",
+                        "9s6osm5g"
+                    ],
+                    "size": 901745,
+                    "date_published": "2026-12-07T12:19:45.666004Z"
                 }
             ]
         },
@@ -276,7 +279,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "chatanimation-fabric-1.3.4+mc1.21.jar",
+                    "file_name": "chatanimation-fabric-1.3.5+mc1.21.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -286,16 +289,16 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/r5X42Lqw/chatanimation-fabric-1.3.4+mc1.21.jar",
-                    "id": "r5X42Lqw",
+                    "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/D92QJNCC/chatanimation-fabric-1.3.5+mc1.21.jar",
+                    "id": "D92QJNCC",
                     "parent_id": "DnNYdJsx",
                     "hashes": {
-                        "sha512": "56ca539069abd719c6378ff60d450e53519fa2f3e2801a2729dc7cf6be634426e02cf6ea95b92c1071fcd4cf239036b8c78e198d1eea41f7623e6f73893f3f5d",
-                        "sha1": "3fde1c1711bb796c6d6f0e3e0eddd79689a9677e"
+                        "sha512": "59fa5401637189df6a16d8bf3f63dc11c58a10ebc7b800641dd749fae4b1bbab2ab13ad314ed7c834d7226ae8b566e327fae3d2a53f7670d6555d65d63c27147",
+                        "sha1": "0c503961eb71946d3e98c60ec022b81f54ab77c7"
                     },
                     "required_dependencies": [],
-                    "size": 431416,
-                    "date_published": "2026-10-05T14:12:43.453984Z"
+                    "size": 432678,
+                    "date_published": "2026-10-16T11:50:35.918553Z"
                 }
             ]
         },
@@ -571,7 +574,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "crittersandcompanions-fabric-1.21.1-2.7.0.jar",
+                    "file_name": "crittersandcompanions-fabric-1.21.1-2.7.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -579,21 +582,21 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/Yd4wb5wZ/versions/p19ZPlZD/crittersandcompanions-fabric-1.21.1-2.7.0.jar",
-                    "id": "p19ZPlZD",
+                    "url": "https://cdn.modrinth.com/data/Yd4wb5wZ/versions/86Y9yfJc/crittersandcompanions-fabric-1.21.1-2.7.1.jar",
+                    "id": "86Y9yfJc",
                     "parent_id": "Yd4wb5wZ",
                     "hashes": {
-                        "sha512": "27f155e348efe985cd0872ed34d8cd45cb78b2d61e2454b657b1f2e4a525b3a3bc324413064d7b3f55bdab7d6a2f5b6ca22b7af979c306d73b18d4c4c1149182",
-                        "sha1": "1d5a5bd681f9b70164165f5728f2660cc49a36a3"
+                        "sha512": "bcf0fb549da4500edabeab00cea6316123d005710a60c4a9c76b7cfa4d848cc41625c89259c64728c823d917c596d6f6e011f5271bddde7086410eae169fd019",
+                        "sha1": "af799ae8bdde6f132f797c8a88e7e43c847bcc65"
                     },
                     "required_dependencies": [
                         "1eAoo2KR",
-                        "lhGA9TYQ",
+                        "P7dR8mSH",
                         "8BmcQJ2H",
-                        "P7dR8mSH"
+                        "lhGA9TYQ"
                     ],
-                    "size": 4193551,
-                    "date_published": "2026-08-14T12:47:25.899734Z"
+                    "size": 4195328,
+                    "date_published": "2026-12-09T17:47:28.167547Z"
                 }
             ]
         },
@@ -697,7 +700,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "fabric-api-0.116.17+1.21.1.jar",
+                    "file_name": "fabric-api-0.116.19+1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -705,16 +708,16 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/Mys3P7lK/fabric-api-0.116.17+1.21.1.jar",
-                    "id": "Mys3P7lK",
+                    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19+1.21.1.jar",
+                    "id": "xAFIszFy",
                     "parent_id": "P7dR8mSH",
                     "hashes": {
-                        "sha512": "98c478217da19181f0e4df3ea6c2da6bdbda271c7544a4aea048513a49b444f1ff5b71dc0df6303017c48e8ff69b7bb6af6179bdf0d0e09ab3c1ee08411857a8",
-                        "sha1": "810b2b0195371a012906241d8b85a32a1d6de53c"
+                        "sha512": "f63299c1af20f56938b34cfdd800dceb867906cd02c4c9ff05181c5f2bf4b4511febe4e0ff47541ed22684db560974b4de93952c11cc5ea77165a7c614f26b82",
+                        "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf"
                     },
                     "required_dependencies": [],
-                    "size": 2452735,
-                    "date_published": "2026-09-01T16:40:04.373428Z"
+                    "size": 2453994,
+                    "date_published": "2026-12-04T14:24:17.891673Z"
                 }
             ]
         },
@@ -734,7 +737,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "fabric-language-kotlin-1.14.1+kotlin.2.4.20.jar",
+                    "file_name": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
                     "mc_versions": [
                         "1.14",
                         "1.14.1",
@@ -783,22 +786,23 @@
                         "26.1.1",
                         "26.1.2",
                         "26.2",
-                        "26.3"
+                        "26.3",
+                        "26.4"
                     ],
                     "loaders": [
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/eRRZzGMc/fabric-language-kotlin-1.14.1+kotlin.2.4.20.jar",
-                    "id": "eRRZzGMc",
+                    "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+                    "id": "5gm6MHc3",
                     "parent_id": "Ha28R6CL",
                     "hashes": {
-                        "sha512": "91404f87774466ce8604aafea791d8cc97b603bc310dce17c8188f94f7783cca6dc14fc726ce871ca317bfe9033c199d8d858d51284106a00754e952147703b8",
-                        "sha1": "62ae40a31b689b52fde399f2143d547a631e942c"
+                        "sha512": "abba59557a24f1a8d01d5d34106bea4ab3af5e20a3329ca09ec838247105eacdcadf8c6bbf8c94a7849623df6b28efab17dd6fbe3729a57c83af982db6e9aac7",
+                        "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b"
                     },
                     "required_dependencies": [],
-                    "size": 8142858,
-                    "date_published": "2026-09-07T12:48:38.555893Z"
+                    "size": 8344584,
+                    "date_published": "2026-12-02T13:36:17.580590Z"
                 }
             ]
         },
@@ -986,7 +990,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "geckolib-fabric-1.21.1-4.9.3.jar",
+                    "file_name": "geckolib-fabric-1.21.1-4.9.6.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -994,18 +998,18 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/tmxM7U4W/geckolib-fabric-1.21.1-4.9.3.jar",
-                    "id": "tmxM7U4W",
+                    "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar",
+                    "id": "RqHzSFlo",
                     "parent_id": "8BmcQJ2H",
                     "hashes": {
-                        "sha512": "e26a1c15d10cf5c1234309dbb82fb23d4783b2594b2454b16a9c964fab9e9912be66904b03eb01ebb94dada298d98de18d66f5e3f4173f771579b56e13f7da16",
-                        "sha1": "b3a6aff6ffff34d20ffde1faa640bcf17ff4b646"
+                        "sha512": "5ae4a66aee1e1e1d9d1c03ffd6b5adc81f59c5b572a34c0c9e10ae91032afb0b2f01f8b2af5d45fc700c48c7a3752c06d0b7c7f2132703871fe14332816d91d9",
+                        "sha1": "8cad3c9fb8a9005fc9ce8f7f115f4186fac01c7a"
                     },
                     "required_dependencies": [
                         "P7dR8mSH"
                     ],
-                    "size": 664463,
-                    "date_published": "2026-09-16T07:32:34.701811Z"
+                    "size": 669054,
+                    "date_published": "2026-11-30T21:51:18.713870Z"
                 }
             ]
         },
@@ -1036,6 +1040,8 @@
                         "1.20.6",
                         "1.21",
                         "1.21.1",
+                        "1.21.10",
+                        "1.21.11",
                         "1.21.2",
                         "1.21.3",
                         "1.21.4",
@@ -1044,8 +1050,6 @@
                         "1.21.7",
                         "1.21.8",
                         "1.21.9",
-                        "1.21.10",
-                        "1.21.11",
                         "26.1",
                         "26.1.1",
                         "26.1.2",
@@ -1297,6 +1301,8 @@
                         "1.20.6",
                         "1.21",
                         "1.21.1",
+                        "1.21.10",
+                        "1.21.11",
                         "1.21.2",
                         "1.21.3",
                         "1.21.4",
@@ -1304,9 +1310,7 @@
                         "1.21.6",
                         "1.21.7",
                         "1.21.8",
-                        "1.21.9",
-                        "1.21.10",
-                        "1.21.11"
+                        "1.21.9"
                     ],
                     "loaders": [
                         "fabric",
@@ -1323,6 +1327,45 @@
                     "required_dependencies": [],
                     "size": 28693,
                     "date_published": "2025-10-28T01:18:24.553346Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "aS4O7usTBTcCc77A",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "olafs-relatively-placed-blocks"
+            },
+            "name": {
+                "modrinth": "Olafs Relatively Placed Blocks"
+            },
+            "id": {
+                "modrinth": "ev5ltlL2"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "olafsrelativeblocks-2.0.2+mc1.21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/ev5ltlL2/versions/XFV9v3zt/olafsrelativeblocks-2.0.2+mc1.21.1.jar",
+                    "id": "XFV9v3zt",
+                    "parent_id": "ev5ltlL2",
+                    "hashes": {
+                        "sha512": "b0eb0b9f06a7a0a132e1f8f5de163d33c96c82d147a4f05ab60ce4d025429ef2ab7cb17a151b33334cfe4acb90c494738e35f6dbcaf1fbd56d077c0948bb85fb",
+                        "sha1": "59b21206ce4637297ac0883e6919c258deefbe0c"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 135451,
+                    "date_published": "2026-11-10T13:57:06.314851Z"
                 }
             ]
         },
@@ -1464,7 +1507,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "rose-gold-equipment-1.7.8.jar",
+                    "file_name": "rosegoldequipment-fabric-mc1.21-1.21.1-1.12.0.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -1473,16 +1516,18 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/ZpZffQVs/versions/XZMlToRo/rose-gold-equipment-1.7.8.jar",
-                    "id": "XZMlToRo",
+                    "url": "https://cdn.modrinth.com/data/ZpZffQVs/versions/OJA2txAz/rosegoldequipment-fabric-mc1.21-1.21.1-1.12.0.jar",
+                    "id": "OJA2txAz",
                     "parent_id": "ZpZffQVs",
                     "hashes": {
-                        "sha512": "68a17c172063936520e414e541e81e91708cb84861844cbf79905f202f5bc7ca8cd0d527fdfc4ca23968a42908cb42267b0c93d8b4f3fde1503f00e49a948220",
-                        "sha1": "c425cd5438c178a20b7490d61cfd46959b2db13d"
+                        "sha512": "d2c80cfa67d4113e622c2e245b340c784f77b78e0e715071d17ab8174d8fb1ee40843c51f39dbe9791c9823a695b406a8b20204fa804f78623ddc37d7714da8e",
+                        "sha1": "e8c5dcff2a2ec0e7f1629e14938132d9334ab0a8"
                     },
-                    "required_dependencies": [],
-                    "size": 224432,
-                    "date_published": "2026-01-24T12:39:56.209644Z"
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 220683,
+                    "date_published": "2026-12-10T10:11:33.976172Z"
                 }
             ]
         },
@@ -1506,7 +1551,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "scholar-fabric-1.21.1-1.2.7.jar",
+                    "file_name": "scholar-fabric-1.21.1-1.2.11.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -1514,19 +1559,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/fX4dIQCo/versions/acPcWK9p/scholar-fabric-1.21.1-1.2.7.jar",
-                    "id": "acPcWK9p",
+                    "url": "https://cdn.modrinth.com/data/fX4dIQCo/versions/JYIgDluu/scholar-fabric-1.21.1-1.2.11.jar",
+                    "id": "JYIgDluu",
                     "parent_id": "fX4dIQCo",
                     "hashes": {
-                        "sha512": "5908563876b2beb790be798903aaa754eaa2696fdc6754ab42d222057a65b11d5b1883bed553d0ee01f7b78fd77fdd21aa693e722f9c5ee6c398cfd0648302e1",
-                        "sha1": "19bf92fbd9872b37112b240427f9df1f715fc61f"
+                        "sha512": "ee5704e61e9128308d8cd0716f9b594a813feb7ab7a1da6f022d26044dc5f6a4469c8cb4b4adfb5a77ba421107833403668d509218977233acfa60792bf28b85",
+                        "sha1": "50c207db86935ac7da5b192131a45e0a5680c8c3"
                     },
                     "required_dependencies": [
                         "P7dR8mSH",
                         "ohNO6lps"
                     ],
-                    "size": 740392,
-                    "date_published": "2026-09-14T10:07:20.579194Z"
+                    "size": 738806,
+                    "date_published": "2026-11-22T03:39:34.460168Z"
                 }
             ]
         },
@@ -1550,6 +1595,8 @@
                     "mc_versions": [
                         "1.21",
                         "1.21.1",
+                        "1.21.10",
+                        "1.21.11",
                         "1.21.2",
                         "1.21.3",
                         "1.21.4",
@@ -1557,9 +1604,7 @@
                         "1.21.6",
                         "1.21.7",
                         "1.21.8",
-                        "1.21.9",
-                        "1.21.10",
-                        "1.21.11"
+                        "1.21.9"
                     ],
                     "loaders": [
                         "fabric"
@@ -1631,7 +1676,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "sodium-fabric-0.8.13+mc1.21.1.jar",
+                    "file_name": "sodium-fabric-0.8.15+mc1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -1639,16 +1684,16 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/SMxNOGZ6/sodium-fabric-0.8.13+mc1.21.1.jar",
-                    "id": "SMxNOGZ6",
+                    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/P6SEPTir/sodium-fabric-0.8.15+mc1.21.1.jar",
+                    "id": "P6SEPTir",
                     "parent_id": "AANobbMI",
                     "hashes": {
-                        "sha512": "8614a374593698069a80ac74de8cd9c28f3928d16819a0e0d6320b538e823f7e54e8be06d5ea5a9c268beb0e02073209d1f831a02dede851588b972367680853",
-                        "sha1": "003c114c85ca88ef3362e018deb6aca0c682d6a1"
+                        "sha512": "76c151defafcee9aedcdfaee142bc9ca426bd2b2cccd15994e10c5a4ed8d7e0c3e2b38466cd3b4810d125908a091576f6e5e9908be016dc62fb6c23843e4f8a0",
+                        "sha1": "b3010f80fdc0d2b152bdf8185a614b55a910a455"
                     },
                     "required_dependencies": [],
-                    "size": 1574609,
-                    "date_published": "2026-08-28T20:55:02.424329Z"
+                    "size": 1578370,
+                    "date_published": "2026-12-08T16:07:21.236082Z"
                 }
             ]
         },
@@ -1831,7 +1876,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "applewoodrebarked-fabric-1.1.0.jar",
+                    "file_name": "applewoodrebarked-fabric-1.2.3.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -1839,19 +1884,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/DQXAzWtW/versions/JcnDYIln/applewoodrebarked-fabric-1.1.0.jar",
-                    "id": "JcnDYIln",
+                    "url": "https://cdn.modrinth.com/data/DQXAzWtW/versions/rowCufiX/applewoodrebarked-fabric-1.2.3.jar",
+                    "id": "rowCufiX",
                     "parent_id": "DQXAzWtW",
                     "hashes": {
-                        "sha512": "e5696ea76e1744e73caaac8ad7151d7bf814d493e703b7e4a87f9d453ceee3c7836902ee06b77c51488e14f7dc4b7ae08eba969a05cfa4290ba261c75047243f",
-                        "sha1": "3f2dbbf358f32fc6ae30ff9467373594c623b71c"
+                        "sha512": "11d50594f6256f3ce0f3f7946448a6cfee2d7e2f4588b18f247bdbcacf4f25226b6f332d611671b22ee090f3fe6bf68e7c7ecbe29dd298bb49c0a527d50adac4",
+                        "sha1": "2e2601c18081774b4ad5a802ab214a009f28da8b"
                     },
                     "required_dependencies": [
-                        "1DWmBJVA",
-                        "lhGA9TYQ"
+                        "lhGA9TYQ",
+                        "1DWmBJVA"
                     ],
-                    "size": 491709,
-                    "date_published": "2026-07-25T13:30:44.306596Z"
+                    "size": 664771,
+                    "date_published": "2026-11-10T11:21:52.174265Z"
                 }
             ]
         },
@@ -1874,7 +1919,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "letsdo-alpinewhispers-fabric-1.0.3.jar",
+                    "file_name": "letsdo-alpinewhispers-fabric-1.0.4.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -1882,18 +1927,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/SSPTBIrB/versions/uhgLGuPe/letsdo-alpinewhispers-fabric-1.0.3.jar",
-                    "id": "uhgLGuPe",
+                    "url": "https://cdn.modrinth.com/data/SSPTBIrB/versions/XWGZqoG4/letsdo-alpinewhispers-fabric-1.0.4.jar",
+                    "id": "XWGZqoG4",
                     "parent_id": "SSPTBIrB",
                     "hashes": {
-                        "sha512": "eefdff6f8a4165d3adf3729b8e1870e7d505872b584a1972250be80a21779c9f6db2e20a1dde97b2200b8ae7895e45f131d97cbd54a34db796fe8ea689e3ac60",
-                        "sha1": "165bbb7e96b45a5f19dca7c56cb1cee005635566"
+                        "sha512": "eeffbbc8bce92cb98ea35a19588414ae467b9d928bd05cb2fbd12e4b6a146cbbfa7bcd2353fd3308db83b3cd828b86d1376f9c3e11ab8ddd1952e90fbabb8dca",
+                        "sha1": "828edf9ca3bb7f48814d7fd5165a12fa35049af1"
                     },
                     "required_dependencies": [
+                        "9s6osm5g",
                         "lhGA9TYQ"
                     ],
-                    "size": 2728307,
-                    "date_published": "2026-09-18T20:09:02.555095Z"
+                    "size": 3628455,
+                    "date_published": "2026-10-12T19:23:32.069789Z"
                 }
             ]
         },
@@ -1902,7 +1948,8 @@
             "pakku_links": [
                 "vrbTGBwuO8mu4t4B",
                 "qRrah8QD7S96vlML",
-                "2TFtxSJVUZjBpqRr"
+                "2TFtxSJVUZjBpqRr",
+                "nzQzWdFdNZgrDWTH"
             ],
             "type": "MOD",
             "side": "BOTH",
@@ -1918,7 +1965,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "letsdo-bakery-fabric-2.1.8.jar",
+                    "file_name": "letsdo-bakery-fabric-2.1.12.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -1926,20 +1973,21 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/oNB5jhlA/versions/EwxFN6K3/letsdo-bakery-fabric-2.1.8.jar",
-                    "id": "EwxFN6K3",
+                    "url": "https://cdn.modrinth.com/data/oNB5jhlA/versions/glNI0nRE/letsdo-bakery-fabric-2.1.12.jar",
+                    "id": "glNI0nRE",
                     "parent_id": "oNB5jhlA",
                     "hashes": {
-                        "sha512": "f8559b2606809aff780e96eb63f2598b2eedf82dee32150c603faf730ed8909a4d65342470ce371ef08d08ad055105a7735c68d3298ea99f5b6276590180737a",
-                        "sha1": "a8708e013f2450a6018306c170d414902b767e57"
+                        "sha512": "a0b4d965be722d142d065ff2648ebd25d3368d12c30a7382da419ecec8fc678ee35b7652bd4a415846a262ee4e1991c853ef88ea037638c4f0e539b1a478c7ab",
+                        "sha1": "dd43d8eabde00001579650d8b8e37fe51500b6ec"
                     },
                     "required_dependencies": [
+                        "fUmGbGfK",
+                        "lhGA9TYQ",
                         "9s6osm5g",
-                        "HJetCzWo",
-                        "lhGA9TYQ"
+                        "HJetCzWo"
                     ],
-                    "size": 1584082,
-                    "date_published": "2026-10-08T12:19:13.457573Z"
+                    "size": 1074277,
+                    "date_published": "2026-11-22T07:53:26.385618Z"
                 }
             ]
         },
@@ -1993,7 +2041,8 @@
             "pakku_id": "F2TEsuRqJfnFz2GY",
             "pakku_links": [
                 "vrbTGBwuO8mu4t4B",
-                "hpMvHWY9qHTcTjvN"
+                "hpMvHWY9qHTcTjvN",
+                "nzQzWdFdNZgrDWTH"
             ],
             "type": "MOD",
             "side": "BOTH",
@@ -2009,7 +2058,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "letsdo-bloomingnature-fabric-1.1.12.jar",
+                    "file_name": "letsdo-bloomingnature-fabric-1.1.15.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -2017,20 +2066,21 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/4Vno77MY/versions/IdlNUFbp/letsdo-bloomingnature-fabric-1.1.12.jar",
-                    "id": "IdlNUFbp",
+                    "url": "https://cdn.modrinth.com/data/4Vno77MY/versions/IZKgbWxy/letsdo-bloomingnature-fabric-1.1.15.jar",
+                    "id": "IZKgbWxy",
                     "parent_id": "4Vno77MY",
                     "hashes": {
-                        "sha512": "64b1bef0ec030bcf8152afd5493d251e269d2b843cd8d7153ebc95159700f6b87205ccfbd8f165984dad1de086752dea0adac43a93407ed2d115c769d2420808",
-                        "sha1": "dc5033706144e70e860f699ab582d093fcdc9651"
+                        "sha512": "ae6a451cfc28cb74a3c6ddffb62614dbe721b7633f3998606e238052ac026868fbb6ad8a4e3424db428a8196b9108a240074a3a54322511303af5d0a0a3b1c3d",
+                        "sha1": "c4ca455ab35b069187cd6fe58a7eef9db81974e2"
                     },
                     "required_dependencies": [
                         "9s6osm5g",
+                        "fUmGbGfK",
                         "lhGA9TYQ",
                         "iGEl6Crx"
                     ],
-                    "size": 3707951,
-                    "date_published": "2026-10-08T09:32:20.563386Z"
+                    "size": 3473275,
+                    "date_published": "2026-12-10T21:17:46.595653Z"
                 }
             ]
         },
@@ -2039,7 +2089,8 @@
             "pakku_links": [
                 "qRrah8QD7S96vlML",
                 "2TFtxSJVUZjBpqRr",
-                "vrbTGBwuO8mu4t4B"
+                "vrbTGBwuO8mu4t4B",
+                "nzQzWdFdNZgrDWTH"
             ],
             "type": "MOD",
             "side": "BOTH",
@@ -2055,7 +2106,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "letsdo-brewery-fabric-2.1.12.jar",
+                    "file_name": "letsdo-brewery-fabric-2.1.15.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -2063,20 +2114,21 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/b7NV2plI/versions/DnJ9s7lm/letsdo-brewery-fabric-2.1.12.jar",
-                    "id": "DnJ9s7lm",
+                    "url": "https://cdn.modrinth.com/data/b7NV2plI/versions/5vnMzRy1/letsdo-brewery-fabric-2.1.15.jar",
+                    "id": "5vnMzRy1",
                     "parent_id": "b7NV2plI",
                     "hashes": {
-                        "sha512": "68bc4cdd8a6860da6e555baa5b7097f6f4bea6b23db38dc19a34b0b1664e3752a63c8a90729f81e17554a7bd6b39a397ade82ae7d829d6f55058f1588580dbe2",
-                        "sha1": "f620ef0f7d6647f2b4af957d8941347e370eb104"
+                        "sha512": "0cb435c5b17565f034fca77332cb24ec8efbcd2e70e8bb331d4eead83a93145e5f07772591d9f449abf13a771701c7b522c5ba03585255bf45c268b0391cc356",
+                        "sha1": "1fce0f89a5906980c36dbc63437bb759f13c5619"
                     },
                     "required_dependencies": [
+                        "9s6osm5g",
+                        "fUmGbGfK",
                         "HJetCzWo",
-                        "lhGA9TYQ",
-                        "9s6osm5g"
+                        "lhGA9TYQ"
                     ],
-                    "size": 2176279,
-                    "date_published": "2026-10-08T12:18:14.701232Z"
+                    "size": 1667779,
+                    "date_published": "2026-12-08T07:48:34.744048Z"
                 }
             ]
         },
@@ -2084,7 +2136,8 @@
             "pakku_id": "48qps965q7Rfm2O7",
             "pakku_links": [
                 "0qKFNxtPKEHOO64D",
-                "2TFtxSJVUZjBpqRr"
+                "2TFtxSJVUZjBpqRr",
+                "nzQzWdFdNZgrDWTH"
             ],
             "type": "MOD",
             "side": "BOTH",
@@ -2100,7 +2153,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "camping-fabric-1.21.1-2.1.5.jar",
+                    "file_name": "letsdo-camping-fabric-2.1.7.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -2108,19 +2161,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/uJXTNuf0/versions/DWkJX6hi/camping-fabric-1.21.1-2.1.5.jar",
-                    "id": "DWkJX6hi",
+                    "url": "https://cdn.modrinth.com/data/uJXTNuf0/versions/WSQ0veGX/letsdo-camping-fabric-2.1.7.jar",
+                    "id": "WSQ0veGX",
                     "parent_id": "uJXTNuf0",
                     "hashes": {
-                        "sha512": "b19e90520b00ed7bbb2afcd42ba84aaeb171a49854df77765a9596e45e50f48a7e862d3a2b44e2fcd7ffb4cb9a841d216e28222251a7ce000fd5cd5cf1242b79",
-                        "sha1": "e3e7e2ceac1400691fe4eca6041cc42b90bfbc18"
+                        "sha512": "cc073e0293f5403021173db5040659dfe1c924758fee1e82d3ae9137e6a7b7cc25d9e3a4692493c1167474ae9ccf74a5a947f034a30d11241972cab666f6dacd",
+                        "sha1": "1f9e9c0e02f7e830003b18d3b8f010266b5d2f16"
                     },
                     "required_dependencies": [
-                        "5aaWibi9",
-                        "9s6osm5g"
+                        "9s6osm5g",
+                        "fUmGbGfK",
+                        "5aaWibi9"
                     ],
-                    "size": 1777071,
-                    "date_published": "2026-09-19T10:58:04.975801Z"
+                    "size": 796313,
+                    "date_published": "2026-11-22T11:41:19.029925Z"
                 }
             ]
         },
@@ -2129,7 +2183,8 @@
             "pakku_links": [
                 "2TFtxSJVUZjBpqRr",
                 "vrbTGBwuO8mu4t4B",
-                "qRrah8QD7S96vlML"
+                "qRrah8QD7S96vlML",
+                "nzQzWdFdNZgrDWTH"
             ],
             "type": "MOD",
             "side": "BOTH",
@@ -2145,7 +2200,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "letsdo-candlelight-fabric-2.1.14.jar",
+                    "file_name": "letsdo-candlelight-fabric-2.1.17.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -2153,20 +2208,21 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/qwbArkQk/versions/tdvaSxlF/letsdo-candlelight-fabric-2.1.14.jar",
-                    "id": "tdvaSxlF",
+                    "url": "https://cdn.modrinth.com/data/qwbArkQk/versions/1Jci8MUt/letsdo-candlelight-fabric-2.1.17.jar",
+                    "id": "1Jci8MUt",
                     "parent_id": "qwbArkQk",
                     "hashes": {
-                        "sha512": "d60b66a91b7e5857efb6dec327326385e3235d051e9109e71e50e3321b323dd9e1b52d9025dc7fb8a087fdb6e3e8bd27c1a0f976f31ee82bc5f9ac9cfe6a2fd1",
-                        "sha1": "840acc0bf15e564cca6bd6e11e77fe96c6b439d2"
+                        "sha512": "bb3ac4ce50449514bad8330a422934d9fb3653e1fed7199ba4f19bdde1c5e56bea31d77ef05c21732633c8466ff5ca293565d67c300a5753eecfee1e7624ee67",
+                        "sha1": "e3f05fcd69b6668ea6b53511f10e239b8d212356"
                     },
                     "required_dependencies": [
                         "HJetCzWo",
-                        "9s6osm5g",
-                        "lhGA9TYQ"
+                        "lhGA9TYQ",
+                        "fUmGbGfK",
+                        "9s6osm5g"
                     ],
-                    "size": 2983450,
-                    "date_published": "2026-10-08T12:16:47.164389Z"
+                    "size": 2489727,
+                    "date_published": "2026-12-08T11:41:36.860741Z"
                 }
             ]
         },
@@ -2174,7 +2230,8 @@
             "pakku_id": "qRrah8QD7S96vlML",
             "pakku_links": [
                 "2TFtxSJVUZjBpqRr",
-                "vrbTGBwuO8mu4t4B"
+                "vrbTGBwuO8mu4t4B",
+                "nzQzWdFdNZgrDWTH"
             ],
             "type": "MOD",
             "side": "BOTH",
@@ -2190,7 +2247,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "letsdo-farm_and_charm-fabric-1.1.27.jar",
+                    "file_name": "letsdo-farm_and_charm-fabric-1.1.31.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -2198,26 +2255,74 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/HJetCzWo/versions/Jka2rwSN/letsdo-farm_and_charm-fabric-1.1.27.jar",
-                    "id": "Jka2rwSN",
+                    "url": "https://cdn.modrinth.com/data/HJetCzWo/versions/Si1XB1sv/letsdo-farm_and_charm-fabric-1.1.31.jar",
+                    "id": "Si1XB1sv",
                     "parent_id": "HJetCzWo",
                     "hashes": {
-                        "sha512": "5b18f4f018481f0ea48375fca7c79636436654728bbc9490db4b5982bbe3fdc8fcd21c05b46d56582e667784cab4deef599f1c1e9342a3166de888ac534bbe7b",
-                        "sha1": "06fb09caa55e60fbf96c28f550e306f2c408d8e7"
+                        "sha512": "7b8c5eb59f25a54bbf126e62b1fd7a5e17aaed8dfb84e7591bd56c4f9928064a583a9905581be59aee8e14967db7c482e6f084d650fda9fc7504591d6d940f62",
+                        "sha1": "ac3a787bb3cf8b56b3d262cf03fa753f544878da"
                     },
                     "required_dependencies": [
+                        "fUmGbGfK",
                         "lhGA9TYQ",
                         "9s6osm5g"
                     ],
-                    "size": 3338797,
-                    "date_published": "2026-10-08T12:14:39.698578Z"
+                    "size": 2844578,
+                    "date_published": "2026-12-08T06:52:11.657325Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "nzQzWdFdNZgrDWTH",
+            "pakku_links": [
+                "KLpSU5qrtzHhP0vt",
+                "2TFtxSJVUZjBpqRr",
+                "vrbTGBwuO8mu4t4B"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "lets-do-foundation"
+            },
+            "name": {
+                "modrinth": "[Let's Do] Foundation"
+            },
+            "id": {
+                "modrinth": "fUmGbGfK"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "letsdo-foundation-fabric-1.1.0.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/fUmGbGfK/versions/m8xoJDLo/letsdo-foundation-fabric-1.1.0.jar",
+                    "id": "m8xoJDLo",
+                    "parent_id": "fUmGbGfK",
+                    "hashes": {
+                        "sha512": "f668769da20a6fae174bdaae0c095ba538aa1a6d7ac5f4b647b587b50bdae402e452a70d7579ed8d96bbc4a755bff7d4065d0a12df18065dbb6837463b59fb11",
+                        "sha1": "2e4a44a6f86a9ac4339ae0a8ccc8cb927e24e4d3"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH",
+                        "9s6osm5g",
+                        "lhGA9TYQ"
+                    ],
+                    "size": 757023,
+                    "date_published": "2026-11-21T16:48:39.046937Z"
                 }
             ]
         },
         {
             "pakku_id": "R0tvuMsidhRD2job",
             "pakku_links": [
-                "vrbTGBwuO8mu4t4B"
+                "vrbTGBwuO8mu4t4B",
+                "nzQzWdFdNZgrDWTH"
             ],
             "type": "MOD",
             "side": "BOTH",
@@ -2233,7 +2338,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "letsdo-furniture-fabric-1.1.6.jar",
+                    "file_name": "letsdo-furniture-fabric-1.1.11.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -2241,18 +2346,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/3JQDJrYW/versions/VNL8B24Q/letsdo-furniture-fabric-1.1.6.jar",
-                    "id": "VNL8B24Q",
+                    "url": "https://cdn.modrinth.com/data/3JQDJrYW/versions/vDVlzKtd/letsdo-furniture-fabric-1.1.11.jar",
+                    "id": "vDVlzKtd",
                     "parent_id": "3JQDJrYW",
                     "hashes": {
-                        "sha512": "2a5450ae3405c70c19c8eafb26c67add88e691137e2c70eaabeb1c3788db00718306705506004c55eefa64ad3ce52bc05813f3a35f3795fa814f272d9ebcda3e",
-                        "sha1": "f82c30ccabafe7197ef713939bd0de6ba41827c9"
+                        "sha512": "be4fdbb557dcfbf924fc37981310d2428c294e31f5b849b7e4387e59cfc76f4ca06bd67a24788241d84e80bc7502cb375b4c91fe3c02d82c0b3456adf1371e74",
+                        "sha1": "4bbdbcbb17099ba14db792869c1073c0349455d8"
                     },
                     "required_dependencies": [
-                        "lhGA9TYQ"
+                        "fUmGbGfK",
+                        "lhGA9TYQ",
+                        "9s6osm5g"
                     ],
-                    "size": 4161207,
-                    "date_published": "2026-09-20T15:43:28.156276Z"
+                    "size": 4355244,
+                    "date_published": "2026-11-22T07:55:19.667248Z"
                 }
             ]
         },
@@ -2275,7 +2382,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "letsdo-hearth_and_timber-fabric-1.0.4.jar",
+                    "file_name": "letsdo-hearth_and_timber-fabric-1.0.5.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -2283,18 +2390,18 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/paO4gjmE/versions/ruUDtR09/letsdo-hearth_and_timber-fabric-1.0.4.jar",
-                    "id": "ruUDtR09",
+                    "url": "https://cdn.modrinth.com/data/paO4gjmE/versions/QhGhYjLN/letsdo-hearth_and_timber-fabric-1.0.5.jar",
+                    "id": "QhGhYjLN",
                     "parent_id": "paO4gjmE",
                     "hashes": {
-                        "sha512": "f72581dd83750c4373ffd99d86c4e6b9350af90e67db7c9d379669bbb5940274a054039ac6ad535846931f4571a69eca7ab8f855cf98262bcf10783233e9220e",
-                        "sha1": "eba71af6818ebe41f77919bdd6cb048fcf587054"
+                        "sha512": "6b4a16416062a63d38ef0c62b54d75eae01e0142d00133b8305138938f60f35aa0fe6c55ea4ff35bebde9220ca0bdb2e30e9d8114cae7aa18e0228288b425b3a",
+                        "sha1": "1db17443f8783c05c90b245704aa061e24909479"
                     },
                     "required_dependencies": [
                         "lhGA9TYQ"
                     ],
-                    "size": 1753628,
-                    "date_published": "2026-09-19T07:06:45.516808Z"
+                    "size": 2299332,
+                    "date_published": "2026-10-14T10:10:03.963969Z"
                 }
             ]
         },
@@ -2302,7 +2409,8 @@
             "pakku_id": "l2KiwmnomcjVP5b0",
             "pakku_links": [
                 "vrbTGBwuO8mu4t4B",
-                "2TFtxSJVUZjBpqRr"
+                "2TFtxSJVUZjBpqRr",
+                "nzQzWdFdNZgrDWTH"
             ],
             "type": "MOD",
             "side": "BOTH",
@@ -2318,7 +2426,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "letsdo-meadow-fabric-1.4.9.jar",
+                    "file_name": "letsdo-meadow-fabric-1.4.11.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -2326,19 +2434,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/ra7o6Sl7/versions/6SFe2fpE/letsdo-meadow-fabric-1.4.9.jar",
-                    "id": "6SFe2fpE",
+                    "url": "https://cdn.modrinth.com/data/ra7o6Sl7/versions/XfL38dSg/letsdo-meadow-fabric-1.4.11.jar",
+                    "id": "XfL38dSg",
                     "parent_id": "ra7o6Sl7",
                     "hashes": {
-                        "sha512": "58bbe611f7dcce0f31a71974eb7c8fe96d259713db595762f4d75253b6f66cd6e4cfd239665bce2ce4d2a7cbb87efdc3baf8e9d9ee0c806e603770c6bae82e3a",
-                        "sha1": "1318470213339371584fb22177e8405b25e63383"
+                        "sha512": "270b9ba20d44823196d8a8feb812eabb19887992e8639a02b83656b267e9a740b811c5b4c9a222654f58aeb06e087a16dd6d008edf98950ef744595ceee050d6",
+                        "sha1": "4a10660d046d7bce581810fcefdb42f0500ece79"
                     },
                     "required_dependencies": [
+                        "9s6osm5g",
                         "lhGA9TYQ",
-                        "9s6osm5g"
+                        "fUmGbGfK"
                     ],
-                    "size": 2143012,
-                    "date_published": "2026-09-18T18:01:11.631337Z"
+                    "size": 2264586,
+                    "date_published": "2026-11-22T07:56:27.984770Z"
                 }
             ]
         },
@@ -2361,26 +2470,27 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "letsdo-vinery-fabric-1.5.3.jar",
+                    "file_name": "letsdo-vinery-fabric-1.5.6.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
                     "loaders": [
                         "fabric"
                     ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/1DWmBJVA/versions/BV45cdzS/letsdo-vinery-fabric-1.5.3.jar",
-                    "id": "BV45cdzS",
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/1DWmBJVA/versions/r0pP4RB4/letsdo-vinery-fabric-1.5.6.jar",
+                    "id": "r0pP4RB4",
                     "parent_id": "1DWmBJVA",
                     "hashes": {
-                        "sha512": "a03575476d004c6256a07577ed034ec0b2cfe4fb385bfc5b8d2bc0fd29f3cb3e37935dc95acbb55dfba9983e9a85c70b6ec14f489dded78feb6c6c08c7f5ed11",
-                        "sha1": "df3c9ca6a335651f3da77d489ba7a517bc0f3feb"
+                        "sha512": "b99065c39fead693ff4fac578d89feb60b047cfa30ffb7cef4e81179aab408e4f8c1437e9632cfb7c89e16fd7557890db2f47af69351220ea2d60e23ba672231",
+                        "sha1": "5b1d5c74fc217dbb5e8c52e413daec4fee6e3d87"
                     },
                     "required_dependencies": [
+                        "9s6osm5g",
                         "lhGA9TYQ"
                     ],
-                    "size": 2984330,
-                    "date_published": "2026-01-28T07:41:28.780710Z"
+                    "size": 2528680,
+                    "date_published": "2026-10-16T05:09:31.938674Z"
                 }
             ]
         }
