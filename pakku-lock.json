@@ -4,7 +4,7 @@
         "1.21.1"
     ],
     "loaders": {
-        "fabric": "0.19.5"
+        "fabric": "0.20.1"
     },
     "projects": [
         {
@@ -1077,49 +1077,6 @@
             ]
         },
         {
-            "pakku_id": "ggVOJfKBJgemRxoS",
-            "pakku_links": [
-                "jwahfpSikFA1IcxC"
-            ],
-            "type": "MOD",
-            "side": "CLIENT",
-            "slug": {
-                "modrinth": "litematica"
-            },
-            "name": {
-                "modrinth": "Litematica"
-            },
-            "id": {
-                "modrinth": "bEpr0Arc"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "litematica-fabric-1.21-0.19.61.jar",
-                    "mc_versions": [
-                        "1.21",
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "fabric"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/bEpr0Arc/versions/o7i8oi1Z/litematica-fabric-1.21-0.19.61.jar",
-                    "id": "o7i8oi1Z",
-                    "parent_id": "bEpr0Arc",
-                    "hashes": {
-                        "sha512": "626d0b9785afa5cd9915a25089213332b0ae6805e992a15c12292fa174146a354c7fa891e5f834e2eb10c281dbd4b4d69081649b2a83b48f22a66bc99220b328",
-                        "sha1": "efce2dd7118b1e61c8aa461bd8cc9902907dd863"
-                    },
-                    "required_dependencies": [
-                        "GcWjdA9I"
-                    ],
-                    "size": 1642590,
-                    "date_published": "2026-07-06T05:06:29.472102Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "oRAVyW5JQJzwjjY3",
             "type": "MOD",
             "side": "BOTH",
@@ -1154,44 +1111,6 @@
                     "required_dependencies": [],
                     "size": 797454,
                     "date_published": "2026-06-27T17:11:51.297165Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "jwahfpSikFA1IcxC",
-            "type": "MOD",
-            "side": "CLIENT",
-            "slug": {
-                "modrinth": "malilib"
-            },
-            "name": {
-                "modrinth": "MaLiLib"
-            },
-            "id": {
-                "modrinth": "GcWjdA9I"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "malilib-fabric-1.21-0.21.10.jar",
-                    "mc_versions": [
-                        "1.21",
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "fabric"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/GcWjdA9I/versions/C99LEy6r/malilib-fabric-1.21-0.21.10.jar",
-                    "id": "C99LEy6r",
-                    "parent_id": "GcWjdA9I",
-                    "hashes": {
-                        "sha512": "9f70b4605ea23f8c8b519622a6cbdcac6c8934c70bab3b8ea2d5da071a37e71ff74406d2e154c5ba4ebc7772d76e97ae94f5760e71632bd8a11d23ae8ae9a111",
-                        "sha1": "e2699ef71618c54fc03c6c8b28e336603596dcef"
-                    },
-                    "required_dependencies": [],
-                    "size": 1411200,
-                    "date_published": "2025-12-25T00:04:56.127921Z"
                 }
             ]
         },
